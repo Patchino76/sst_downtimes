@@ -1,0 +1,14 @@
+tag_id,tag_name,description,group,downtime_hours,downtime_count,avg_downtime_minutes
+1854,SST_FB_UPPER_SCREEN_STR1,ПОТОК 1: горно сито старт / стоп,Stream_1-4,655.97,459,85.75
+1855,SST_FB_UPPER_SCREEN_STR2,ПОТОК 2: горно сито старт / стоп,Stream_1-4,678.25,495,82.21
+1856,SST_FB_UPPER_SCREEN_STR3,ПОТОК 3: горно сито старт / Стоп,Stream_1-4,670.95,451,89.26
+1858,SST_FB_UPPER_SCREEN_STR4,ПОТОК 4: горно сито старт / Стоп,Stream_1-4,673.35,459,88.02
+911,SST_FB_SCREEN_STR5,ПОТОК 5: долно сито старт / стоп,Stream_5-13,603.47,467,77.53
+923,SST_FB_SCREEN_STR6,ПОТОК 6: долно сито старт / стоп,Stream_5-13,709.07,542,78.49
+939,SST_FB_SCREEN_STR7,ПОТОК 7: долно сито старт / стоп,Stream_5-13,653.73,455,86.21
+953,SST_FB_SCREEN_STR8,ПОТОК 8: долно сито старт / стоп,Stream_5-13,701.35,454,92.69
+967,SST_FB_SCREEN_STR9,ПОТОК 9: долно сито старт / стоп,Stream_5-13,804.62,463,104.27
+981,SST_FB_SCREEN_STR10,ПОТОК 10: долно сито старт / стоп,Stream_5-13,687.17,440,93.70
+995,SST_FB_SCREEN_STR11,ПОТОК 11: долно сито старт / стоп,Stream_5-13,693.77,455,91.49
+1000,SST_FB_SCREEN_STR12,ПОТОК 12: долно сито старт / стоп,Stream_5-13,677.22,487,83.44
+1006,SST_FB_SCREEN_STR13,ПОТОК 13: долно сито старт / стоп,Stream_5-13,897.97,496,108.62
